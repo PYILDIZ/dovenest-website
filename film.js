@@ -52,7 +52,7 @@
     const box = day.getBoundingClientRect()
     goal = place(box)
     top.classList.toggle('night', goal > 2.5)
-    top.classList.toggle('away', box.bottom < 90)
+    top.classList.toggle('away', box.bottom < innerHeight - 30)
     if (!frame) frame = requestAnimationFrame(tick)
   }
   addEventListener('scroll', moved, { passive: true })
